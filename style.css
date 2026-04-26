@@ -2,6 +2,8 @@
    PhoneLife Extension — SillyTavern
    Soft Pastel Kawaii Theme with Glassmorphism
    ============================================================ */
+/* นำเข้า FontAwesome เพื่อให้เรียกใช้ไอคอนแบบ fas fa-xxx ได้ */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css');
 
 @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&family=Noto+Sans+Thai:wght@300;400;500;700&display=swap');
 
