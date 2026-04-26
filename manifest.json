@@ -1,0 +1,10 @@
+{
+  "display_name": "📱 PhoneLife — Social & Lifestyle Hub",
+  "version": "1.0.0",
+  "description": "A fully immersive phone simulator with Instagram, LINE, TikTok, Twitter, Settings, Notes, Music, Weather, and Pet minigame — all tailored per character.",
+  "js": "index.js",
+  "css": "style.css",
+  "author": "PhoneLife Extension",
+  "homePage": "https://github.com/your-username/sillytavern-phonelife",
+  "tags": ["ui", "immersion", "social", "fun"]
+}
